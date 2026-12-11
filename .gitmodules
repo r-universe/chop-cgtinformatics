@@ -9,3 +9,6 @@
 [submodule "REDCapTidieR"]
 	path = REDCapTidieR
 	url = https://github.com/chop-cgtinformatics/redcaptidier
+[submodule "ggswim"]
+	path = ggswim
+	url = https://github.com/chop-cgtinformatics/ggswim
